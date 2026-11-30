@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 class Vector:
     '''Describes a vector in 2D space'''
     x = 0,
