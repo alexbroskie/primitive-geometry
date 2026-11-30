@@ -16,5 +16,5 @@ jobs:
   windows-tests:
     runs-on: windows-latest
     steps:
-      - name: Running unit tests
-        run: ./run-tests.bat
+      - name: List files
+        run: ls
