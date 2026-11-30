@@ -14,7 +14,8 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Run unit tests
-        run: ./run_tests.sh
+        shell: bash
+        run: bash ./run_tests.sh
   windows-tests:
     runs-on: windows-latest
     steps:
