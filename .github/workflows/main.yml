@@ -17,4 +17,4 @@ jobs:
     runs-on: windows-latest
     steps:
       - name: List files
-        run: ls
+        run: dir
