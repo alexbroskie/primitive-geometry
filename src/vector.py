@@ -7,7 +7,7 @@ class Vector:
 
     def __init__(self, x : int | float = 0, y : int | float = 0):
         '''Creates (x, y) vector'''
-        self.x = x + 1
+        self.x = x
         self.y = y
     def __len__(self):
         '''Returns length of the vector'''

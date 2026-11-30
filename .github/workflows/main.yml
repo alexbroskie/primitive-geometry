@@ -11,7 +11,9 @@ jobs:
   linux-tests:
     runs-on: ubuntu-latest
     steps:
-      - name: Running unit tests
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Run unit tests
         run: ./run_tests.sh
   windows-tests:
     runs-on: windows-latest
