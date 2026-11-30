@@ -17,4 +17,6 @@ jobs:
     runs-on: windows-latest
     steps:
       - name: List files
-        run: dir
+        run: |
+          - echo "Outputing"
+          - dir
